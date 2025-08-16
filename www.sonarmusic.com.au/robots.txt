@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /soundtracks
+Disallow: /categories/music
+
+Sitemap: https://www.sonarmusic.com.au/sitemap.xml

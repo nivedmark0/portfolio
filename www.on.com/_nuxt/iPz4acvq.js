@@ -1,0 +1,1 @@
+import{aA as s,n as u,aB as n,N as c}from"./-mzJGDXG.js";function r(){const t=s("use-load-layout",()=>!1),a=u(()=>t.value===!0);function e(){t.value=!0}const{stop:o}=n(()=>{e()},1e4);return c(a,()=>{o()}),{isActive:a,loadLayout:e}}export{r as u};

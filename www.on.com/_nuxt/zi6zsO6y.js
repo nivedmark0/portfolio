@@ -1,0 +1,1 @@
+const o={get isDebugMode(){return typeof window<"u"&&window.localStorage.getItem("on_debug_mode")==="1"},log(...e){this.isDebugMode&&console.log(...e)},error(...e){this.isDebugMode&&console.error(...e)},throw(e){if(this.isDebugMode)throw new Error(e)}};export{o as d};

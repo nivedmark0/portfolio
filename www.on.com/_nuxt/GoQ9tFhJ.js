@@ -1,0 +1,1 @@
+import{aQ as i,n as t,aR as r}from"./-mzJGDXG.js";function u(){const{getExperiments:s}=i(),e=t(()=>s(Object.values(r))),n=t(()=>({key:"amplitude_experiments",value:JSON.stringify(e.value??{})}));return{experiments:e,experimentsCheckoutAttribute:n}}export{u};

@@ -1,0 +1,3 @@
+User agent: *
+Disallow:
+Sitemap: https://www.argor-heraeus/data/sitemap.xml

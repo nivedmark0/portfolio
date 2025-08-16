@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /trackback/
+Disallow: /wp-content/uploads/wp-import-export-lite/
+Disallow: /*?s=*
+
+Allow: /wp-admin/admin-ajax.php
+Allow: /wp-content/uploads/
+Allow: /feed/
+Allow: /rss/
+
+Sitemap: https://webdesignerdepot.com/sitemap_index.xml

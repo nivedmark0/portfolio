@@ -1,0 +1,2 @@
+const n=(r,t=!0)=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",minimumFractionDigits:t?2:0,maximumFractionDigits:2}).format(r),o=(r,t)=>{const e=new Intl.NumberFormat("en-US",t),m=`${r}`.replace(/[^\d.-]/g,"");return m?e.format(m):""},a=(r,t=!1)=>{const e=r==null?void 0:r.replace(/[^0-9.-]+/g,"");return e?t?parseInt(e,10):Number(e):NaN};export{o as f,n,a as s};
+//# sourceMappingURL=pricing-03f3c7e1.js.map

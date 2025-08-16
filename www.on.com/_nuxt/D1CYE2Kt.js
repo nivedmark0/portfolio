@@ -1,0 +1,1 @@
+function u(t){const r="https://checkout.on.com/account/logout?return_url=",n=`/pages/logout-redirect?${`https://www.on.com${t}`}`;{const o=new URL(r);o.searchParams.set("return_url",n);const e=decodeURIComponent(o.toString());window.location.href=e}}export{u as l};

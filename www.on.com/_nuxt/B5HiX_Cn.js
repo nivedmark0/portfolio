@@ -1,0 +1,1 @@
+import{c as a,aA as u,bu as o,n as i}from"./-mzJGDXG.js";const r="isWebView",f=()=>{const s=a(),e=u(r,()=>!1);return o(()=>{const t=s.query.webview;t==="true"?e.value=!0:t==="false"&&(e.value=!1)}),i(()=>e.value)};export{f as u};

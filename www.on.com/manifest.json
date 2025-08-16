@@ -1,0 +1,24 @@
+{
+  "name": "On",
+  "short_name": "On",
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.on_running.on_app",
+      "id": "com.on_running.on_app"
+    }
+  ],
+  "icons": [
+    {
+      "src": "./on-app-icon192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./on-app-icon512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

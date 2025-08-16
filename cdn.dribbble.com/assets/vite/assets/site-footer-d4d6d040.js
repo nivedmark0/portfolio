@@ -1,0 +1,2 @@
+document.addEventListener("click",e=>{e.target.closest("[data-sl-dialog-show]")&&document.querySelector(`sl-dialog#${e.target.dataset.slDialogShow}`).show(),e.target.closest("[data-sl-dialog-hide]")&&e.target.closest("sl-dialog").hide()});const t={init({isFramer:e=!1}={}){this.bindFooterMarqueeScroll()},bindFooterMarqueeScroll(){const e=document.querySelector("[data-site-footer-marquee]");e&&e.addEventListener("scroll",()=>{e.scrollLeft>0&&e.classList.add("site-footer-marquee--scrolled")})}};export{t as S};
+//# sourceMappingURL=site-footer-d4d6d040.js.map

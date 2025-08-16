@@ -1,0 +1,1 @@
+var h=(r=>(r.h1="h1",r.h2="h2",r.h3="h3",r.h4="h4",r.h5="h5",r.p="p",r))(h||{}),a=(r=>(r.xsmall="xsmall",r.small="small",r.medium="medium",r.large="large",r.xlarge="xlarge",r.banner="banner",r))(a||{});export{h as H,a};

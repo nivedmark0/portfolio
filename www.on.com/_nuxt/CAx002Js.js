@@ -1,0 +1,1 @@
+import{_ as o,e as s,o as n,A as t}from"./-mzJGDXG.js";const r={},c={width:"24",height:"24",viewBox:"0 0 24 24",fill:"currentColor",xmlns:"http://www.w3.org/2000/svg"};function l(a,e){return n(),s("svg",c,e[0]||(e[0]=[t("path",{d:"M21 12.5H3v-1h18v1Z"},null,-1),t("path",{d:"M12.5 3v18h-1V3h1Z"},null,-1)]))}const _=o(r,[["render",l]]);export{_ as I};

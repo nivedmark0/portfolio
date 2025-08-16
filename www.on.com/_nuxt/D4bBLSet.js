@@ -1,0 +1,1 @@
+import{aA as r,bv as e}from"./-mzJGDXG.js";function n(){const o=e(),t=e();return{onChatBotInputFocus:o.on,focusChatBotInput:o.trigger,onChatBotScrollDown:t.on,triggerChatBotScrollDown:t.trigger}}function g(){return r("ChatBotToggleStore",()=>n()).value}export{g as u};

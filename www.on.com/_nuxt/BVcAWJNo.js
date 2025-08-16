@@ -1,0 +1,21 @@
+import{aJ as k,aK as p,aL as S,aM as P,aN as N,aO as b}from"./-mzJGDXG.js";var a={kind:"Document",definitions:[{kind:"OperationDefinition",operation:"query",name:{kind:"Name",value:"fetchContentfulPage"},variableDefinitions:[{kind:"VariableDefinition",variable:{kind:"Variable",name:{kind:"Name",value:"slug"}},type:{kind:"NonNullType",type:{kind:"NamedType",name:{kind:"Name",value:"String"}}},directives:[]},{kind:"VariableDefinition",variable:{kind:"Variable",name:{kind:"Name",value:"locale"}},type:{kind:"NamedType",name:{kind:"Name",value:"String"}},directives:[]},{kind:"VariableDefinition",variable:{kind:"Variable",name:{kind:"Name",value:"preview"}},type:{kind:"NamedType",name:{kind:"Name",value:"Boolean"}},directives:[]}],directives:[],selectionSet:{kind:"SelectionSet",selections:[{kind:"Field",name:{kind:"Name",value:"pageCollection"},arguments:[{kind:"Argument",name:{kind:"Name",value:"limit"},value:{kind:"IntValue",value:"1"}},{kind:"Argument",name:{kind:"Name",value:"locale"},value:{kind:"Variable",name:{kind:"Name",value:"locale"}}},{kind:"Argument",name:{kind:"Name",value:"where"},value:{kind:"ObjectValue",fields:[{kind:"ObjectField",name:{kind:"Name",value:"slug"},value:{kind:"Variable",name:{kind:"Name",value:"slug"}}}]}},{kind:"Argument",name:{kind:"Name",value:"preview"},value:{kind:"Variable",name:{kind:"Name",value:"preview"}}}],directives:[],selectionSet:{kind:"SelectionSet",selections:[{kind:"Field",name:{kind:"Name",value:"items"},arguments:[],directives:[],selectionSet:{kind:"SelectionSet",selections:[{kind:"FragmentSpread",name:{kind:"Name",value:"PageSettings"},directives:[]},{kind:"Field",name:{kind:"Name",value:"content"},arguments:[],directives:[],selectionSet:{kind:"SelectionSet",selections:[{kind:"FragmentSpread",name:{kind:"Name",value:"PageCollectionPage"},directives:[]},{kind:"FragmentSpread",name:{kind:"Name",value:"PageStoryPage"},directives:[]},{kind:"FragmentSpread",name:{kind:"Name",value:"PageGenericPage"},directives:[]},{kind:"FragmentSpread",name:{kind:"Name",value:"PagePLP"},directives:[]}]}}]}}]}}]}}],loc:{start:0,end:686}};a.loc.source={body:`#import '../../../api/_fragments/pages/PageSettings.gql'
+#import '../../../api/_fragments/pages/PageCollectionPage.gql'
+#import '../../../api/_fragments/pages/PageStoryPage.gql'
+#import '../../../api/_fragments/pages/PagePLP.gql'
+#import '../../../api/_fragments/pages/PageGenericPage.gql'
+#import '../../../api/_fragments/contentTypes/Seo.gql'
+
+query fetchContentfulPage($slug: String!, $locale: String, $preview: Boolean) {
+  pageCollection(limit: 1, locale: $locale, where: { slug: $slug }, preview: $preview) {
+    items {
+      ...PageSettings
+      content {
+        ...PageCollectionPage
+        ...PageStoryPage
+        ...PageGenericPage
+        ...PagePLP
+      }
+    }
+  }
+}
+`,name:"GraphQL request",locationOffset:{line:1,column:1}};var f={};function l(e){return e.filter(function(n){if(n.kind!=="FragmentDefinition")return!0;var i=n.name.value;return f[i]?!1:(f[i]=!0,!0)})}a.definitions=a.definitions.concat(l(k.definitions));a.definitions=a.definitions.concat(l(p.definitions));a.definitions=a.definitions.concat(l(S.definitions));a.definitions=a.definitions.concat(l(P.definitions));a.definitions=a.definitions.concat(l(N.definitions));a.definitions=a.definitions.concat(l(b.definitions));function s(e,n){if(e.kind==="FragmentSpread")n.add(e.name.value);else if(e.kind==="VariableDefinition"){var i=e.type;i.kind==="NamedType"&&n.add(i.name.value)}e.selectionSet&&e.selectionSet.selections.forEach(function(t){s(t,n)}),e.variableDefinitions&&e.variableDefinitions.forEach(function(t){s(t,n)}),e.definitions&&e.definitions.forEach(function(t){s(t,n)})}var m={};(function(){a.definitions.forEach(function(n){if(n.name){var i=new Set;s(n,i),m[n.name.value]=i}})})();function u(e,n){for(var i=0;i<e.definitions.length;i++){var t=e.definitions[i];if(t.name&&t.name.value==n)return t}}function h(e,n){var i={kind:e.kind,definitions:[u(e,n)]};e.hasOwnProperty("loc")&&(i.loc=e.loc);var t=m[n]||new Set,c=new Set,r=new Set;for(t.forEach(function(o){r.add(o)});r.size>0;){var g=r;r=new Set,g.forEach(function(o){if(!c.has(o)){c.add(o);var d=m[o]||new Set;d.forEach(function(v){r.add(v)})}})}return c.forEach(function(o){var d=u(e,o);d&&i.definitions.push(d)}),i}h(a,"fetchContentfulPage");export{a as d};
